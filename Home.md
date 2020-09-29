@@ -34,6 +34,14 @@ Docker Hub
 
 ![docker](https://user-images.githubusercontent.com/50223742/94530972-b5defa00-01f0-11eb-8e1a-c3bd52ac6d9d.png)
 
+**EC2**
+
+Launch EC2 instance with following screenshots of settings
+
+![ec2 instance ami](https://user-images.githubusercontent.com/50223742/94535930-fccfee00-01f6-11eb-95ad-f9b45fa055ce.png)
+
+
+
 # **Section 4**
 Discussion of part not implemented
 
