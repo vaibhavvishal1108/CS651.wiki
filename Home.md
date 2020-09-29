@@ -45,3 +45,7 @@ Special Issue 1 When an instance stops running we can freeze it by using AMIs (A
 # **Section 6**
 Special Issue 2 The solution to IP address changing is creating Elastic IPs. In EC2 we can create elastic IPs and allocate them to one instance. This way we can have the same IP even if the Instance stops or reboots.
 
+# **Section 7**
+In Amazon EC2 the user has to do most of the installation (of ruby, gems, etc.) and push/pull of images. In ElasticBeanstalk this is done automatically. Another difference is that EBS is completely free of cost unlike EC2.
+
+Project Status Successfully completed project. Indcluded all aspects - Docker push, Amazon Instance, Image pull and Application run.
