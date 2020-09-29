@@ -24,3 +24,15 @@ The photos are uploaded in Amazon AWS S3 bucket with bucket name : vaibhavphotos
 Here one can see in "inspect" page that source of images is AWS S3 bucket vaibhavphotosite
 
  ![bucket link in image](https://user-images.githubusercontent.com/50223742/94529948-3bfa4100-01ef-11eb-9d30-c270a7ec4a8e.png)
+
+
+Discussion of part not implemented
+
+Deployment on Amazon EC2 not implemented as some errors keep coming up while installing docker or something wrong in docker file or some step missing while pulling up image. 
+
+# **Section 5**
+Special Issue 1 When an instance stops running we can freeze it by using AMIs (Amazon Machine Image). This will store a state of the application and there won't be any data loss. For Complete implementation we need to create an Amazon S3 bucket and export this EC2 image to it. However, our account is free tier so this is not possible.
+
+
+
+
