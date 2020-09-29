@@ -45,8 +45,9 @@ Launch EC2 instance with following screenshots of settings
 ![ec2 review](https://user-images.githubusercontent.com/50223742/94536175-4f110f00-01f7-11eb-9994-055707c10a70.png)
 
 
+Now we can see our EC2 instance running 
 
-
+![ec2 running instance](https://user-images.githubusercontent.com/50223742/94537748-0574f400-01f8-11eb-9f0b-c506622dfec2.png)
 
 
 # **Section 4**
