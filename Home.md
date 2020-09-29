@@ -19,7 +19,7 @@ Given below are examples of the pages of each user, displaying their photo, comm
 
 The photos are uploaded in Amazon AWS S3 bucket with bucket name : vaibhavphotosite as shown in below screenshot
 
-
+![S3 bucket](https://user-images.githubusercontent.com/50223742/94529839-179e6480-01ef-11eb-96c6-c31fa1f738bf.png)
 
 Here one can see in "inspect" page that source of images is AWS S3 bucket vaibhavphotosite
 
