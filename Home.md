@@ -1,6 +1,6 @@
 Welcome to the CS651 wiki!
 
-**# Section 1**
+# **Section 1**
 
 Welcome to the Photosite wiki! 
 
@@ -8,7 +8,7 @@ Welcome to the Photosite wiki!
 
 Description: In this project the first url:user/index will display the a webpage that lists the information of all the users (userid, first name, last name). Clicking on the users first name , which is a link will navigate to the second url :/photo/index/id .This page will display the user photo, photo creation time , comments on that photo and comment created time, name of the user who commented.
 
-**# Section 2**
+# **Section 2**
 
 Demonstration of Project:```` This is the first page showing the list of users with their id’s and names. Here the ‘first-name’ should be a link to the user’s respective page containing their photos and comments. I have the user id as the link.
 
@@ -29,8 +29,12 @@ Here one can see in "inspect" page that source of images is AWS S3 bucket vaibha
 
  ![bucket link in image](https://user-images.githubusercontent.com/50223742/94529948-3bfa4100-01ef-11eb-9d30-c270a7ec4a8e.png)
 
+# **Section 3**
+Docker Hub
 
-**# Section 4**
+
+
+# **Section 4**
 Discussion of part not implemented
 
 Deployment on Amazon EC2 not implemented as some errors keep coming up while installing docker or something wrong in docker file or some step missing while pulling up image. 
@@ -38,6 +42,6 @@ Deployment on Amazon EC2 not implemented as some errors keep coming up while ins
 # **Section 5**
 Special Issue 1 When an instance stops running we can freeze it by using AMIs (Amazon Machine Image). This will store a state of the application and there won't be any data loss. For Complete implementation we need to create an Amazon S3 bucket and export this EC2 image to it. However, our account is free tier so this is not possible.
 
-**# Section 6**
+# **Section 6**
 Special Issue 2 The solution to IP address changing is creating Elastic IPs. In EC2 we can create elastic IPs and allocate them to one instance. This way we can have the same IP even if the Instance stops or reboots.
 
