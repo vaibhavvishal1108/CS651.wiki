@@ -23,4 +23,4 @@ The photos are uploaded in Amazon AWS S3 bucket with bucket name : vaibhavphotos
 
 Here one can see in "inspect" page that source of images is AWS S3 bucket vaibhavphotosite
 
- 
+ ![bucket link in image](https://user-images.githubusercontent.com/50223742/94529948-3bfa4100-01ef-11eb-9d30-c270a7ec4a8e.png)
