@@ -40,6 +40,10 @@ Launch EC2 instance with following screenshots of settings
 
 ![ec2 instance ami](https://user-images.githubusercontent.com/50223742/94535930-fccfee00-01f6-11eb-95ad-f9b45fa055ce.png)
 
+![ec2 instance storage](https://user-images.githubusercontent.com/50223742/94536072-2c7ef600-01f7-11eb-85c0-c9934d36c2f0.png)
+
+
+
 
 
 # **Section 4**
