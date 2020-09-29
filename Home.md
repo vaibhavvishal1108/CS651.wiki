@@ -42,6 +42,9 @@ Launch EC2 instance with following screenshots of settings
 
 ![ec2 instance storage](https://user-images.githubusercontent.com/50223742/94536072-2c7ef600-01f7-11eb-85c0-c9934d36c2f0.png)
 
+![ec2 review](https://user-images.githubusercontent.com/50223742/94536175-4f110f00-01f7-11eb-9994-055707c10a70.png)
+
+
 
 
 
