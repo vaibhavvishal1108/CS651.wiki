@@ -7,7 +7,7 @@ Description: In this project the first url:user/index will display the a webpage
 Demonstration of Project:```` This is the first page showing the list of users with their id’s and names. Here the ‘first-name’ should be a link to the user’s respective page containing their photos and comments. I have the user id as the link.
 
 
-![](Screenshots of Project\user_index.png)
+![user_index](https://user-images.githubusercontent.com/50223742/94516902-b620ca80-01db-11eb-8d5a-73afd958a702.png)
 
 Given below are all the pages of each user, displaying their photo, comments and date.
 
