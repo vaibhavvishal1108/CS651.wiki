@@ -9,6 +9,8 @@ Demonstration of Project:```` This is the first page showing the list of users w
 
 ![user_index](https://user-images.githubusercontent.com/50223742/94516902-b620ca80-01db-11eb-8d5a-73afd958a702.png)
 
-Given below are all the pages of each user, displaying their photo, comments and date.
+Given below are examples of the pages of each user, displaying their photo, comments and date.
 
 ![user_id](https://user-images.githubusercontent.com/50223742/94517136-229bc980-01dc-11eb-8409-ec60cc5defc0.png)
+
+![photo_user_link](https://user-images.githubusercontent.com/50223742/94517280-773f4480-01dc-11eb-93a2-3defb697006c.png)
