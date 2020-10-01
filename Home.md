@@ -33,12 +33,15 @@ Here one can see in "inspect" page that source of images is AWS S3 bucket vaibha
 
 Docker container
 We create a Docker image with Dockerfile and push it to our Docker Hub
+
 **Step 1**
+
 Create Dockerfile
 
 ![dockerfile](https://user-images.githubusercontent.com/50223742/94772531-b0a7b980-036e-11eb-8bfb-5a5122607f18.png)
 
 **Step 2**
+
 create docker image with following command
 
 _docker image build -t vaibhav1108/photosite-web ._
@@ -46,14 +49,17 @@ _docker image build -t vaibhav1108/photosite-web ._
 ![5](https://user-images.githubusercontent.com/50223742/94772403-69b9c400-036e-11eb-901f-32722356293d.png)
 
 **Step 3**
+
 Provision a docker container with the image created via following command
 
  docker run -p 3000:3000 vaibhav1108/photosite-web
+
 We can see list of images created as below:
 
 ![7](https://user-images.githubusercontent.com/50223742/94772436-776f4980-036e-11eb-8771-f3b4075cf49e.png)
 
 **Step 4**
+
 Login to docker and push our Docker image to Docker Hub
 
 _docker login_
@@ -79,28 +85,34 @@ Launch EC2 instance with following screenshots of settings
 
 Now we can see our EC2 instance running 
 
-img
+![instance run](https://user-images.githubusercontent.com/50223742/94772588-d0d77880-036e-11eb-9900-4081813285af.png)
 
 Next is connecting to our instance
 
 **Step 6**
-We will use SSH client Putty to connecting to our instance
+
+We will use SSH client Putty for connecting to our instance
 
 Add public IPv4 address of our instance in host/IP address field of Putty
-img
+
+![putty1](https://user-images.githubusercontent.com/50223742/94772651-f2386480-036e-11eb-85fe-73d769f63013.png)
 
 Type in the username in "Data" tab of Putty, in my case it is:
+
 _"ubuntu"_
-img
+
+![putty2](https://user-images.githubusercontent.com/50223742/94772670-fe242680-036e-11eb-9984-d3de9341e4db.png)
 
 Browse and put in the private key for our instance (.ppk version converted from .pem version, through puttygen)
-img
+
+![putty3](https://user-images.githubusercontent.com/50223742/94772695-08462500-036f-11eb-858c-19fa7b968c25.png)
 
 Next click open, and our instance should be connected
 
-img
+![9](https://user-images.githubusercontent.com/50223742/94772471-8eae3700-036e-11eb-9f0d-9af75c6ca2fc.png)
 
 **Step 7**
+
 Install Docker on our EC2 instance with following commands
 
 _sudo apt-get update_
