@@ -123,6 +123,7 @@ Next click open, and our instance should be connected
 Install Docker on our EC2 instance with following commands
 
 _sudo apt-get update_
+
 _sudo apt-get install docker-ce docker-ce-cli containerd.io_
 
 ![10](https://user-images.githubusercontent.com/50223742/94773298-54459980-0370-11eb-9492-818725c33f41.png)
@@ -146,13 +147,6 @@ sudo usermod -aG docker ${USER}
 
 ![10](https://user-images.githubusercontent.com/50223742/94773298-54459980-0370-11eb-9492-818725c33f41.png)
 
-Step 9
-
-Restart docker
-
-_sudo service docker restart_
-
-![10](https://user-images.githubusercontent.com/50223742/94773298-54459980-0370-11eb-9492-818725c33f41.png)
 
 Step 10
 
@@ -180,7 +174,9 @@ Discussion of part not implemented
 
 Everything running successfully
 
-Project Status Successfully completed project. Indcluded all aspects - Docker push, Amazon Instance, Image pull and Application run.
+Project Status: Successfully completed project. 
+
+Indcluded all aspects - Docker push, Amazon Instance, Image pull and Application run.
 
 
 # **Section 5**
