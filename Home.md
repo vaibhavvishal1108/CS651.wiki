@@ -71,7 +71,14 @@ _docker push vaibhav1108/photosite-web_
 
 ![8](https://user-images.githubusercontent.com/50223742/94772453-80f8b180-036e-11eb-824c-53fa25ea78e7.png)
 
+Now we can see our docker hub has repository created
+
+
+![docker hub](https://user-images.githubusercontent.com/50223742/94772494-9c63bc80-036e-11eb-9837-8b2405b95fdc.png)
+
+
 **Step 5**
+
 **EC2**
 
 Launch EC2 instance with following screenshots of settings
@@ -118,18 +125,26 @@ Install Docker on our EC2 instance with following commands
 _sudo apt-get update_
 _sudo apt-get install docker-ce docker-ce-cli containerd.io_
 
+![10](https://user-images.githubusercontent.com/50223742/94773298-54459980-0370-11eb-9492-818725c33f41.png)
+
+
 **Step 8**
+
 Pull docker image from docker hub
 
 _docker pull vaibhav1108/photosite-web_
 
+![10](https://user-images.githubusercontent.com/50223742/94773298-54459980-0370-11eb-9492-818725c33f41.png)
 
-**Step 8**
+
+**Step 9**
 
 Add User to docker group to run docker commands without sudo
 
 
 sudo usermod -aG docker ${USER}
+
+![10](https://user-images.githubusercontent.com/50223742/94773298-54459980-0370-11eb-9492-818725c33f41.png)
 
 Step 9
 
@@ -137,35 +152,47 @@ Restart docker
 
 _sudo service docker restart_
 
+![10](https://user-images.githubusercontent.com/50223742/94773298-54459980-0370-11eb-9492-818725c33f41.png)
+
 Step 10
 
 run docker container
 
-img
-
 _docker run -p 3000:3000 vaibhav1108/photosite-web_
 
-img
+![docker running on ec2](https://user-images.githubusercontent.com/50223742/94772514-a5ed2480-036e-11eb-9875-583c5e2b5112.png)
 
 And now in browser use EC2 instance's public IPv4 address combined with port in use to see our photosite-web app running on our EC2 instance
 
 http://13.58.189.183:3000/user
 
+We can see our user page here
+
+![photosite web app running on EC2](https://user-images.githubusercontent.com/50223742/94772636-e482df00-036e-11eb-800c-ae5497c984c0.png)
+
+This is one of the photos page
+
+![photos page on ec2](https://user-images.githubusercontent.com/50223742/94772604-da60e080-036e-11eb-9f8e-348c00154fce.png)
 
 # **Section 4**
+
 Discussion of part not implemented
 
 Everything running successfully
+
 Project Status Successfully completed project. Indcluded all aspects - Docker push, Amazon Instance, Image pull and Application run.
 
 
 # **Section 5**
+
 Special Issue 1 When an instance stops running we can freeze it by using AMIs (Amazon Machine Image). This will store a state of the application and there won't be any data loss. For Complete implementation we need to create an Amazon S3 bucket and export this EC2 image to it. 
 
 # **Section 6**
+
 Special Issue 2 The solution to IP address changing is creating Elastic IPs. In EC2 we can create elastic IPs and allocate them to one instance. This way we can have the same IP even if the Instance stops or reboots.
 
 # **Section 7**
+
 In Amazon EC2 the user has to do most of the installation (of ruby, gems, etc.) and push/pull of images. In ElasticBeanstalk this is done automatically. Another difference is that EBS is completely free of cost unlike EC2.
 
 
