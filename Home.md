@@ -30,10 +30,37 @@ Here one can see in "inspect" page that source of images is AWS S3 bucket vaibha
  ![bucket link in image](https://user-images.githubusercontent.com/50223742/94529948-3bfa4100-01ef-11eb-9d30-c270a7ec4a8e.png)
 
 # **Section 3**
-Docker Hub
 
-![docker](https://user-images.githubusercontent.com/50223742/94530972-b5defa00-01f0-11eb-8e1a-c3bd52ac6d9d.png)
+Docker container
+We create a Docker image with Dockerfile and push it to our Docker Hub
+**Step 1**
+Create Dockerfile
+img
 
+**Step 2**
+create docker image with following command
+
+_docker image build -t vaibhav1108/photosite-web ._
+
+**Step 3**
+Provision a docker container with the image created via following command
+
+ docker run -p 3000:3000 vaibhav1108/photosite-web
+We can see list of images created as below:
+img
+
+**Step 4**
+Login to docker and push our Docker image to Docker Hub
+
+_docker login_
+
+img 
+
+_docker push vaibhav1108/photosite-web_
+img
+
+
+**Step 5**
 **EC2**
 
 Launch EC2 instance with following screenshots of settings
@@ -47,16 +74,76 @@ Launch EC2 instance with following screenshots of settings
 
 Now we can see our EC2 instance running 
 
-![ec2 running instance](https://user-images.githubusercontent.com/50223742/94537748-0574f400-01f8-11eb-9f0b-c506622dfec2.png)
+img
+
+Next is connecting to our instance
+
+**Step 6**
+We will use SSH client Putty to connecting to our instance
+
+Add public IPv4 address of our instance in host/IP address field of Putty
+img
+
+Type in the username in "Data" tab of Putty, in my case it is:
+_"ubuntu"_
+img
+
+Browse and put in the private key for our instance (.ppk version converted from .pem version, through puttygen)
+img
+
+Next click open, and our instance should be connected
+
+img
+
+**Step 7**
+Install Docker on our EC2 instance with following commands
+
+_sudo apt-get update_
+_sudo apt-get install docker-ce docker-ce-cli containerd.io_
+
+**Step 8**
+Pull docker image from docker hub
+
+_docker pull vaibhav1108/photosite-web_
+
+
+**Step 8**
+
+Add User to docker group to run docker commands without sudo
+
+
+sudo usermod -aG docker ${USER}
+
+Step 9
+
+Restart docker
+
+_sudo service docker restart_
+
+Step 10
+
+run docker container
+
+img
+
+_docker run -p 3000:3000 vaibhav1108/photosite-web_
+
+img
+
+And now in browser use EC2 instance's public IPv4 address combined with port in use to see our photosite-web app running on our EC2 instance
+
+http://13.58.189.183:3000/user
 
 
 # **Section 4**
 Discussion of part not implemented
 
-Deployment on Amazon EC2 not implemented as some errors keep coming up while installing docker or something wrong in docker file or some step missing while pulling up image. 
+Everything running successfully
+Project Status Successfully completed project. Indcluded all aspects - Docker push, Amazon Instance, Image pull and Application run.
+
 
 # **Section 5**
-Special Issue 1 When an instance stops running we can freeze it by using AMIs (Amazon Machine Image). This will store a state of the application and there won't be any data loss. For Complete implementation we need to create an Amazon S3 bucket and export this EC2 image to it. However, our account is free tier so this is not possible.
+Special Issue 1 When an instance stops running we can freeze it by using AMIs (Amazon Machine Image). This will store a state of the application and there won't be any data loss. For Complete implementation we need to create an Amazon S3 bucket and export this EC2 image to it. 
 
 # **Section 6**
 Special Issue 2 The solution to IP address changing is creating Elastic IPs. In EC2 we can create elastic IPs and allocate them to one instance. This way we can have the same IP even if the Instance stops or reboots.
@@ -64,8 +151,7 @@ Special Issue 2 The solution to IP address changing is creating Elastic IPs. In 
 # **Section 7**
 In Amazon EC2 the user has to do most of the installation (of ruby, gems, etc.) and push/pull of images. In ElasticBeanstalk this is done automatically. Another difference is that EBS is completely free of cost unlike EC2.
 
-Project Status Successfully completed project. Indcluded all aspects - Docker push, Amazon Instance, Image pull and Application run.
 
 # **Section 8**
 
-Youtube Demo: https://www.youtube.com/watch?v=a2Qx8WrQzaA
+Youtube Demo: 
